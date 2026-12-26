@@ -2,7 +2,7 @@
 
 适用于 B142 V09 舵机的 Windows 64 位串口检测工具。可逐项检测或依次测试，支持独立听音和本地 Excel 报告。
 
-**[下载最新 Windows 版 EXE](https://github.com/WGJDZT/b142_test/releases/latest/download/KPOWER_B142_V09.exe)** · [查看发布记录及校验文件](https://github.com/WGJDZT/b142_test/releases)
+本仓库仅提供使用说明。产线使用的 EXE 由内部单独分发。
 
 ## 使用方法
 
@@ -30,5 +30,3 @@
 - 依次检测版本、11 项默认参数、正反转转速与电流、电压、温度和电流指令限幅。版本或默认参数复测未通过时，停止本轮检测。
 - 每天生成一份 `测试报告/B142_YYYY-MM-DD.xlsx`，包含完整 Ping、各项结果及最后测试时间。同一天的相同 Ping 只保留一行。整轮检测替换该行，单项补测只更新对应项和时间。独立听音和清除故障不写入报告。
 - 如果程序所在目录不可写，报告保存至当前用户的 `文档/KPOWER/B142/测试报告`。如 Excel 占用文件，关闭表格后上位机会自动补写。
-
-本仓库提供可执行程序和使用说明。请从 Releases 下载 EXE，GitHub 自动生成的 Source code 压缩包不含可执行程序。
