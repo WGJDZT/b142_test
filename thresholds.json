@@ -1,0 +1,20 @@
+{
+  "model": "b142_v09",
+  "allowed_versions": ["b142_v09"],
+  "sample_ms": 20,
+  "samples": 25,
+  "max_encoder_rpm": 600,
+  "encoder_turns_per_output_turn": 1,
+  "current_below_ma": 300,
+  "speed_direction_limits": {
+    "encoder_sign": -1,
+    "forward_above_rpm": 30,
+    "reverse_below_rpm": -30
+  },
+  "limits": {
+    "speed_rpm": null,
+    "current_a": null,
+    "voltage_v": [10, 13],
+    "temperature_c": [10, 50]
+  }
+}
